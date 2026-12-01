@@ -1,0 +1,14 @@
+{
+  "platform": "eastmoney",
+  "fetch_time": "2026-12-01 13:45:40",
+  "count": 1,
+  "news": [
+    {
+      "title": "英伟达与SpaceX合作 将Vera Rubin NVL72计算平台引入太空",
+      "link": "https://finance.eastmoney.com/a/202612013944158950.html",
+      "source": "东方财富网",
+      "detail": "英伟达 宣布与 SpaceX 合作，将基于 英伟达 Vera Rubin NVL72系统开发太空计算平台，用于 SpaceX 首代Starmind AI卫星。该平台将 英伟达 在地面AI 数据中心 使用的加速计算架构延伸至轨道计算环境，以支持太空中的AI计算任务。 （文章来源：财联社）",
+      "publish_time": "2026-12-01 13:42:54"
+    }
+  ]
+}
